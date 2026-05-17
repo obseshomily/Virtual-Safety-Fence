@@ -1,8 +1,8 @@
-import cv2
-from ultralytics import YOLO
+import cv2 # Pastikan OpenCV sudah terinstall: pip install opencv-python
+from ultralytics import YOLO # Pastikan ultralytics sudah terinstall: pip install ultralytics
 
 # Load model YOLO
-model = YOLO("yolov8n.pt")
+model = YOLO("yolov8n.pt") # Model kecil untuk deteksi cepat
 
 # Webcam laptop
 cap = cv2.VideoCapture(0)
